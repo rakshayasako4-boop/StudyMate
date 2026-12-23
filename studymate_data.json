@@ -1,0 +1,35 @@
+{
+    "profile": {
+        "name": "Sandhiya",
+        "email": "sandhiyabose05@gmail.com",
+        "college": "kamaraj college",
+        "department": "CSE",
+        "year": "Second Year",
+        "hours": 2,
+        "preferred_time": "Evening"
+    },
+    "subjects": [
+        {
+            "name": "java",
+            "difficulty": "Easy",
+            "exam_date": "2027-01-14",
+            "topics": [
+                "interface"
+            ]
+        }
+    ],
+    "study_plan": [
+        {
+            "date": "2026-12-23",
+            "subject": "java",
+            "topic": "interface",
+            "difficulty": "Easy",
+            "start_time": "17:00",
+            "end_time": "17:45",
+            "status": "Pending",
+            "id": "efcb64b8-9b3a-4919-9843-0a133415c5b4",
+            "time": "Not specified",
+            "duration": 45
+        }
+    ]
+}
